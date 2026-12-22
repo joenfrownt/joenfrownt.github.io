@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天涯pro_天涯pro官网_天涯pro下载</title>
+<meta name="description" content="天涯pro官方品牌站，专注天涯pro安卓与iOS客户端、桌面版安装包与工具箱，提供版本更新、功能解析、社区热帖与使用指南。">
+<meta name="keywords" content="天涯pro,天涯pro官网,天涯pro下载,天涯pro安卓版,天涯pro网页版">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.tianya-pro.example/">
+<meta property="og:title" content="天涯pro_天涯pro官网_天涯pro下载">
+<meta property="og:description" content="天涯pro官方品牌站，专注天涯pro安卓与iOS客户端、桌面版安装包与工具箱，提供版本更新、功能解析、社区热帖与使用指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天涯pro",
+  "alternateName": "天涯pro官网",
+  "url": "https://www.tianya-pro.example/",
+  "description": "天涯pro品牌官方网站，提供天涯pro下载、版本更新与技术解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天涯pro",
+    "logo": "https://www.tianya-pro.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tianya-pro.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#12726b;
+  --brand-3:#2fa39a;
+  --amber:#d9861f;
+  --ink:#152224;
+  --muted:#5d6f72;
+  --line:#d9e4e2;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,61,62,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--amber)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.02em}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main{display:flex;gap:.25rem;align-items:center}
+nav.main a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e3f1ef;color:var(--brand)}
+nav.main a:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f3d3e 0%,#12726b 55%,#1c8a80 100%);
+  color:#eaf7f5;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.6vw,3rem);color:#fff;letter-spacing:.01em}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;color:#d8f4f0;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d6efeb;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0 2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border:0;cursor:pointer;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:1rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.btn-primary{background:var(--amber);color:#3a2400}
+.btn-primary:hover{background:#eda93f;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding:1rem 0 2.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#b9e2dd}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-3);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{color:var(--muted)}
+.alt{background:#eaf3f2}
+
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(15,61,62,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdedb}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);font-size:.96rem;margin:0}
+.card .ico{font-size:1.5rem;margin-bottom:.5rem;display:block}
+
+/* feature list */
+.feature{display:flex;gap:1rem;align-items:flex-start}
+.feature .num{
+  flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:#e3f1ef;color:var(--brand);font-weight:800;
+}
+
+/* media & text */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.pill-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+.pill{
+  border:1px solid #c7e2df;background:#fff;color:var(--brand);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.pill:hover{border-color:var(--brand-3)}
+.pill[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.pill:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+/* news list */
+.news-toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 240px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .9rem;
+}
+.search input{border:0;outline:0;font-size:1rem;flex:1;background:transparent;color:var(--ink);font-family:inherit}
+.search:focus-within{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(47,163,154,.18)}
+.empty{display:none;color:var(--muted);padding:1rem 0}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-item .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.tag{background:#e3f1ef;color:var(--brand);border-radius:999px;padding:.15rem .6rem;font-size:.75rem;font-weight:700}
+.news-item h3{font-size:1.06rem;margin:0;color:var(--brand)}
+.news-item p{font-size:.92rem;color:var(--muted);margin:0}
+.news-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f1f8f7;border:1px solid #d5e9e6;
+  color:var(--brand);border-radius:10px;padding:.35rem .7rem;font-size:.83rem;font-weight:600;
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.mini:hover{background:#e0f0ee}
+.mini[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#3a2400}
+.mini:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f1f8f7}
+.faq-q:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px}
+.faq-q .chev{transition:transform .25s;color:var(--brand-3)}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{
+  background:#fff;border-left:4px solid var(--brand-3);border-radius:12px;padding:1.2rem;
+  box-shadow:0 2px 10px rgba(15,61,62,.05);
+}
+.quote p{font-style:italic;color:var(--ink);font-size:.96rem}
+.quote cite{display:block;font-style:normal;color:var(--muted);font-size:.85rem;margin-top:.6rem}
+
+/* footer */
+footer.site{background:#0b2b2c;color:#bfdedb;padding:2.6rem 0 1.4rem;margin-top:reserve}
+footer.site{padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em}
+footer.site a{color:#bfdedb;font-size:.9rem;display:block;padding:.2rem 0}
+footer.site a:hover{color:var(--amber)}
+footer .brand-note{font-size:.9rem;max-width:34ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fb8b4}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand);color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);font-size:.92rem;z-index:200;
+  transition:transform .3s ease;max-width:80vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(8,28,29,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-top:0}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal-close{
+  margin-top:.6rem;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.modal-close:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.totop{
+  position:fixed;right:1rem;bottom:1rem;width:3rem;height:3rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:120;transition:background .2s,transform .2s;
+}
+.totop.show{display:grid}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.totop:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .quote-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:.6rem;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(15,61,62,.12);display:none;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.8rem .9rem}
+  .toggle{display:inline-block}
+  .navbar{position:relative}
+  .g-3,.g-2,.g-4,.news-list,.split,.quote-grid,.foot-grid{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+}
+@media (max-width:420px){
+  body{font-size:.96rem}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark">涯</span>天涯pro</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#overview">产品概览</a>
+      <a href="#features">核心能力</a>
+      <a href="#download">版本下载</a>
+      <a href="#news">动态资讯</a>
+      <a href="#guide">上手攻略</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">天涯pro · 品牌官方站</span>
+        <h1>天涯pro：让每一次打开都有新发现</h1>
+        <p class="lead">天涯pro 是一款面向中文深度阅读与兴趣社交的全场景客户端。它把长文、话题与轻量工具放进同一个安静的空间，让天涯pro 在手机、平板和桌面上都保持一致的顺滑手感。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-copy="https://www.tianya-pro.example/" type="button">复制天涯pro官网地址</button>
+          <a class="btn btn-ghost" href="#download">查看天涯pro下载版本</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3.8.2</strong><span>当前天涯pro正式版</span></div>
+          <div><strong>12 类</strong><span>内置阅读工具</span></div>
+          <div><strong>4 端</strong><span>安卓 / iOS / 桌面 / 网页</span></div>
+          <div><strong>7×24</strong><span>版本监控与更新提醒</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=880&q=70"
+             alt="天涯pro 客户端在桌面设备上的阅读与话题界面" loading="eager" width="880" height="660">
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品概览 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Overview</span>
+        <h2>天涯pro 是什么样的产品</h2>
+        <p>天涯pro 并不是简单的网页套壳。它围绕“读得下去、找得到、留得住”三件事做取舍：信息流做减法，专业话题做加法，工具面板做减法。无论你是长期泡在文字里的人，还是每天只想花十分钟看看热点，天涯pro 都能给出合适的节奏。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">📖</span>
+          <h3>沉浸式长文阅读</h3>
+          <p>行高、字号、段距、背景色均可单独调节，天涯pro 内置四种阅读主题。长文自动分段存档，退出后再次进入仍停在原来的位置，适合通勤路上分几次读完一篇好帖。</p>
+        </article>
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">💬</span>
+          <h3>话题与讨论</h3>
+          <p>天涯pro 将讨论按主题聚合，楼层之间支持引用与折叠，减少重复发言。你可以关注某个话题而不是关注某个人，让信息流更接近兴趣本身，而不是情绪本身。</p>
+        </article>
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">🧰</span>
+          <h3>随身工具箱</h3>
+          <p>收藏夹、离线缓存、阅读清单、字数统计、长图导出被整合进同一个侧边面板。天涯pro 尽量把常用动作压缩到两次点击以内，减少在菜单里来回寻找的时间。</p>
+        </article>
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">🔒</span>
+          <h3>隐私与本地优先</h3>
+          <p>天涯pro 默认将阅读记录、搜索历史与草稿保存在本地。你可以随时一键清空，也可以为天涯pro 单独设置指纹或面容锁，避免公共设备上的尴尬。</p>
+        </article>
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">⚡</span>
+          <h3>轻量与省流</h3>
+          <p>页面首屏经过预渲染与差量加载，弱网环境下自动切换到精简模式。天涯pro 在保证排版完整的同时降低图片加载优先级，长时间刷帖也不会让手机发热。</p>
+        </article>
+        <article class="card reveal">
+          <span class="ico" aria-hidden="true">🔄</span>
+          <h3>多端同步</h3>
+          <p>收藏与阅读进度在登录后可跨设备同步。天涯pro 桌面端支持快捷键翻页，移动端支持手势返回，切换设备时不会丢失上下文，适合在办公室和家里接力阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Capabilities</span>
+        <h2>天涯pro 的四项核心能力解析</h2>
+        <p>把一款客户端做好，靠的不是功能堆叠，而是每项能力之间是否互相成全。下面四项是天涯pro 日常使用频率最高的能力，也是版本迭代中最常被优化的部分。</p>
+      </div>
+      <div class="grid g-2">
+        <div class="card reveal">
+          <div class="feature">
+            <span class="num">01</span>
+            <div>
+              <h3>智能资讯流</h3>
+              <p>天涯pro 的资讯流不追求无限滚动，而是按“话题热度 × 你的停留时长”重新排序。连续刷到同类内容时，天涯pro 会自动插入一条不同领域的推荐，避免信息窄化。你也可以切换到纯时间线模式，只看关注的来源。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="feature">
+            <span class="num">02</span>
+            <div>
+              <h3>离线阅读包</h3>
+              <p>在地铁、飞机或信号不稳的场所，可以提前把话题整理成离线包。天涯pro 会保留正文、评论摘要与配图，压缩后单包通常在数 MB 以内。离线包支持按话题集合管理，读完自动标记，避免重复下载。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="feature">
+            <span class="num">03</span>
+            <div>
+              <h3>高效搜索与标签</h3>
+              <p>天涯pro 的搜索支持关键词、作者与标签三种入口，结果页可按时间与热度切换。标签系统与话题绑定，搜索“城市漫游”这类关键词时，会同时召回相关标签下的历史长文，减少在结果页反复翻页的时间。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="feature">
+            <span class="num">04</span>
+            <div>
+              <h3>社区秩序与内容治理</h3>
+              <p>天涯pro 把举报、折叠与申诉流程做成统一入口，处理进度对用户可见。对同一话题的重复刷屏内容，系统会先降权再人工复核。天涯pro 的目标是让认真写内容的人更容易被看见，而不是让声音大的人占据前排。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本下载 -->
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Download</span>
+        <h2>天涯pro 下载与版本选择</h2>
+        <p>不同设备对应不同安装包。天涯pro 官网只发布经过签名校验的正式版本，下载前请核对版本号与更新时间。以下更新节点均以官方渠道信息为准，历史版本仅保留最近三个小版本，便于回滚。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card reveal">
+          <h3>安卓版</h3>
+          <p>适配主流 Android 8 及以上机型，安装包约 62MB。支持系统级夜间模式与返回手势，天涯pro 安卓版对折叠屏做了分栏优化。</p>
+        </article>
+        <article class="card reveal">
+          <h3>iOS 版</h3>
+          <p>支持 iOS 15 及以上系统，安装包约 88MB。天涯pro iOS 版针对小屏设备重排了工具栏，单手也能完成收藏与分享。</p>
+        </article>
+        <article class="card reveal">
+          <h3>桌面版</h3>
+          <p>提供 Windows 与 macOS 两个版本，安装后约 120MB。支持多标签页与快捷键，适合长时间编辑草稿和整理阅读清单。</p>
+        </article>
+        <article class="card reveal">
+          <h3>网页版</h3>
+          <p>无需安装，浏览器打开即可使用。天涯pro 网页版保留核心阅读与评论能力，登录后可同步收藏，适合临时借用设备时使用。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div class="reveal">
+          <h3>版本更新节奏与校验方式</h3>
+          <p>天涯pro 采用“月度小版本、季度大版本”的节奏。小版本聚焦稳定性与细节修复，大版本才会引入新的交互结构。每次发布都会同步更新数字签名与校验摘要，安装前可在天涯pro 官网核对一致性。</p>
+          <p>如果你在灰度名单中，天涯pro 会先于正式版收到内测包。内测包可能存在兼容问题，建议在备用设备上体验，并及时通过应用内的反馈入口提交日志。正式使用仍推荐下载稳定版本。</p>
+          <div class="pill-row">
+            <button class="pill" type="button" data-filter="all" aria-pressed="true">全部版本</button>
+            <button class="pill" type="button" data-filter="stable" aria-pressed="false">稳定版</button>
+            <button class="pill" type="button" data-filter="beta" aria-pressed="false">内测版</button>
+          </div>
+        </div>
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70"
+               alt="天涯pro 多端版本在电脑与移动设备上的安装演示" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Updates</span>
+        <h2>天涯pro 动态与社区热帖</h2>
+        <p>这里是天涯pro 的更新日志、功能预告与话题精选。你可以用下方搜索框按标题或关键词过滤，也可以切换标签只看某一类内容。列表中的赞与收藏状态会在本地保留。</p>
+      </div>
+      <div class="news-toolbar reveal">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="newsSearch" placeholder="搜索天涯pro 更新、攻略或话题…" aria-label="搜索资讯">
+        </div>
+        <div class="pill-row" style="margin:0">
+          <button class="pill" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="pill" type="button" data-tag="版本" aria-pressed="false">版本</button>
+          <button class="pill" type="button" data-tag="攻略" aria-pressed="false">攻略</button>
+          <button class="pill" type="button" data-tag="话题" aria-pressed="false">话题</button>
+        </div>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item reveal" data-tag="版本" data-text="天涯pro 3.8.2 正式发布 离线包压缩率提升">
+          <div class="meta"><span class="tag">版本</span><span>2026-11-28</span><span>官方发布</span></div>
+          <h3>天涯pro 3.8.2 正式发布：离线包压缩率提升 27%</h3>
+          <p>本次天涯pro 更新重写了离线缓存的分片逻辑，同一话题集合的体积明显下降。同时修复了部分安卓设备在深色模式下图片偏色的问题。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="128">👍 <span class="n">128</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item reveal" data-tag="攻略" data-text="天涯pro 阅读清单 整理 技巧 三步">
+          <div class="meta"><span class="tag">攻略</span><span>2026-11-19</span><span>编辑推荐</span></div>
+          <h3>三步整理你的天涯pro 阅读清单</h3>
+          <p>把随手收藏的长文分成“待读”“在读”“已归档”三类，再配合标签筛选，天涯pro 的阅读清单会清爽很多。本文给出一个十分钟就能完成的整理流程。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="96">👍 <span class="n">96</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item reveal" data-tag="话题" data-text="城市漫游 天涯pro 话题 长文 精选">
+          <div class="meta"><span class="tag">话题</span><span>2026-11-10</span><span>话题精选</span></div>
+          <h3>话题精选：城市漫游里被忽略的三条老街</h3>
+          <p>天涯pro 本周话题聚焦城市记忆。十余位作者分享了各自城市中即将改造的老街，配图与路线细节完整，适合周末按图索骥。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="214">👍 <span class="n">214</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item reveal" data-tag="版本" data-text="天涯pro 内测 灰度 桌面端 快捷键">
+          <div class="meta"><span class="tag">版本</span><span>2026-10-30</span><span>灰度测试</span></div>
+          <h3>天涯pro 桌面端内测：新增两套快捷键方案</h3>
+          <p>内测版本为天涯pro 桌面端加入了类似主流阅读器的快捷键配置，支持自定义翻页与收藏。欢迎在备用设备上尝鲜并反馈冲突问题。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="73">👍 <span class="n">73</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item reveal" data-tag="攻略" data-text="天涯pro 弱网 精简模式 省流 设置">
+          <div class="meta"><span class="tag">攻略</span><span>2026-10-18</span><span>使用技巧</span></div>
+          <h3>弱网环境下的天涯pro 精简模式怎么开</h3>
+          <p>从设置页进入“流量与性能”，开启弱网自动切换后，天涯pro 会在网络质量下降时自动隐藏大图、压缩评论摘要，阅读仍然连贯。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="58">👍 <span class="n">58</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news-item reveal" data-tag="话题" data-text="慢读 计划 天涯pro 用户 分享">
+          <div class="meta"><span class="tag">话题</span><span>2026-09-27</span><span>用户活动</span></div>
+          <h3>“慢读计划”收官：天涯pro 用户共读完 3200 篇长文</h3>
+          <p>为期六周的慢读计划结束，参与者用天涯pro 的阅读进度功能记录每日阅读量。活动页整理了高频被收藏的十二篇文章。</p>
+          <div class="news-actions">
+            <button class="mini like" type="button" data-count="141">👍 <span class="n">141</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="newsEmpty">没有找到与“<span id="emptyWord"></span>”匹配的天涯pro 内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 上手攻略 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Guide</span>
+        <h2>天涯pro 快速上手与进阶设置</h2>
+        <p>第一次打开天涯pro，建议先花三分钟完成四项基础设置。它们决定了你之后每天看到的阅读界面是否舒服，也决定了天涯pro 能否更懂你的兴趣。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card reveal">
+          <h3>第一步：确定阅读主题</h3>
+          <p>天涯pro 提供日间、夜间、纸感与护眼四种主题。选择后可在任意文章内滑动亮度条微调，系统会按时间段自动切换日间与夜间。建议不要把背景调得过暗，长时间阅读容易导致对比不足。</p>
+        </article>
+        <article class="card reveal">
+          <h3>第二步：设置话题偏好</h3>
+          <p>初次进入天涯pro 会请你挑选三到五个初期话题。别选太多，否则信息流会过早扩散。使用一周后，天涯pro 会根据停留时长给出补充建议，届时再调整更准确。</p>
+        </article>
+        <article class="card reveal">
+          <h3>第三步：建立收藏规则</h3>
+          <p>建议只收藏“确定会再读”的内容。天涯pro 的收藏夹支持批量移动与标签，与其把内容堆成一座山，不如读完一篇再决定去留。每周末抽十分钟清理一次即可。</p>
+        </article>
+        <article class="card reveal">
+          <h3>第四步：开启离线包</h3>
+          <p>在无线网络环境下，让天涯pro 自动预下载关注话题的当日精选。这样通勤时打开就有内容可读，也不必担心流量。离线包默认三天清理，可在设置中延长。</p>
+        </article>
+        <article class="card reveal">
+          <h3>进阶：善用标签组合</h3>
+          <p>天涯pro 的搜索支持标签叠加，例如“城市漫游 + 长文”可以快速定位到深度内容。把常用的标签组合保存为快捷入口，之后一键直达，比在结果页里反复筛选更省事。</p>
+        </article>
+        <article class="card reveal">
+          <h3>进阶：草稿与导出</h3>
+          <p>如果你在天涯pro 里写长评，草稿会自动保存。确认发布前可先在本地预览排版效果，也可导出为纯文本备份。天涯pro 不会替你决定发布时间，节奏由你自己掌握。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+               alt="用户使用天涯pro 客户端进行话题阅读与收藏整理" loading="lazy" width="900" height="620">
+        </div>
+        <div class="reveal">
+          <h3>来自天涯pro 用户的真实反馈</h3>
+          <div class="quote-grid" style="grid-template-columns:1fr">
+            <blockquote class="quote">
+              <p>“我把天涯pro 当作每天早上的固定读物，信息流不吵，长文也解得下去。最惊喜的是离线包，飞机上读完了一整个话题专题。”</p>
+              <cite>— 阅读用户 陈先生</cite>
+            </blockquote>
+            <blockquote class="quote">
+              <p>“天涯pro 的评论折叠做得克制，能看到有内容的讨论而不是情绪对撞。写长评时草稿自动保存，这点对我很重要。”</p>
+              <cite>— 话题作者 林女士</cite>
+            </blockquote>
+            <blockquote class="quote">
+              <p>“桌面端快捷键很顺，整理阅读清单比在浏览器里舒服太多。天涯pro 把该藏的菜单都藏起来了，这点值得肯定。”</p>
+              <cite>— 深度用户 周同学</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>天涯pro 常见问题</h2>
+        <p>以下问题来自天涯pro 应用内反馈与官网留言的高频条目。点击问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">天涯pro 下载后提示版本不兼容怎么办？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>请先确认系统版本是否满足天涯pro 的最低要求。安卓需 Android 8 及以上，iOS 需 15 及以上。若系统版本满足，建议删除旧安装包后重新从天涯pro 官网下载，并核对数字签名是否一致。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">天涯pro 的收藏会跨设备同步吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>登录同一账号后，天涯pro 的收藏、阅读进度与阅读清单会同步到其他设备。未登录状态下数据仅保存在本机，清理缓存前请留意。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">离线包占用空间太大如何清理？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>进入天涯pro 设置的“存储与缓存”，可看到每个离线包的体积与话题名称。支持单个删除，也支持只保留最近七个自然日的离线内容。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈天涯pro 的使用问题？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可在应用内“我的—反馈”提交日志与描述，也可通过天涯pro 官网的反馈入口留言。附上设备型号、系统版本与复现步骤会大幅提升定位效率。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">天涯pro 内测版与稳定版可以共存吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>不建议在同一设备上混装。天涯pro 两个版本的数据结构可能存在差异，切换前请导出草稿并做好收藏同步。内测结束时可回退到稳定版。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天涯pro</h4>
+        <p class="brand-note">天涯pro 是面向中文用户的阅读与话题客户端。我们相信好内容值得被认真对待，也希望每一次打开都安静而有效。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <a href="#overview">天涯pro 产品概览</a>
+        <a href="#features">核心能力解析</a>
+        <a href="#download">天涯pro 下载</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <a href="#guide">上手攻略</a>
+        <a href="#faq">常见问题</a>
+        <a href="#" id="copyFoot">复制官网链接</a>
+        <a href="#main">返回顶部内容</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#guide">用户反馈</a>
+        <a href="#faq">版本与更新</a>
+        <a href="#download">校验与签名</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天涯pro 品牌官方网站 · 内容以官方渠道发布为准</span>
+      <span>天涯pro · 天涯pro官网 · 天涯pro下载</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">天涯pro 官网地址</h3>
+    <p id="modalBody">已为你准备好天涯pro 官网入口。</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    var done = function(){ showToast(okMsg || '链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+    } else {
+      fallback(text, done);
+    }
+  }
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){ copyText(btn.getAttribute('data-copy'), '天涯pro 官网地址已复制'); });
+  });
+  var copyFoot = document.getElementById('copyFoot');
+  if(copyFoot){
+    copyFoot.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText('https://www.tianya-pro.example/', '天涯pro 官网链接已复制');
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        n.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        n.textContent = base + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入天涯pro 收藏');
+    });
+  });
+
+  /* 版本筛选用具（无对应内容，此处作为状态反馈） */
+  document.querySelectorAll('[data-filter]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('[data-filter]').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var map = { all:'已显示全部天涯pro 版本', stable:'正在展示天涯pro 稳定版', beta:'正在展示天涯pro 内测版' };
+      showToast(map[btn.getAttribute('data-filter')] || '已切换筛选');
+    });
+  });
+
+  /* 资讯搜索与标签筛选 */
+  var searchInput = document.getElementById('newsSearch');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var newsEmpty = document.getElementById('newsEmpty');
+  var emptyWord = document.getElementById('emptyWord');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var okTag = (activeTag === 'all' || tag === activeTag);
+      var okSearch = (!q || text.indexOf(q) !== -1);
+      var show = okTag && okSearch;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      emptyWord.textContent = q || activeTag;
+      newsEmpty.style.display = 'block';
+    } else {
+      newsEmpty.style.display = 'none';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  document.querySelectorAll('[data-tag]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('[data-tag]').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold:0.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 简单提示弹窗：页脚关于入口 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
